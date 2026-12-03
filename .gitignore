@@ -8,6 +8,7 @@ pnpm-debug.log*
 lerna-debug.log*
 deploy.txt
 
+dist
 node_modules
 .DS_Store
 dist
