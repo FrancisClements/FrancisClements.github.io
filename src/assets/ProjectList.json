@@ -3,10 +3,10 @@
     "works":[
     {
         "title": "BodyCamBust",
-        "desc": "350k+ subscribers. 10M views (long-form), 16M views (short-form). Made channel branding, custom templates and software.",
+        "desc": "370k+ subscribers. 10M views (long-form), 16M views (short-form). Made channel branding, custom templates and software.",
         "src": "bodycambust/thumbnail.jpg",
         "tags": ["pr", "ae", "ps", "ai", "sapphire", "py", "c#"],
-        "links": [],
+        "links": [{"tiktok": "https://www.tiktok.com/@bodycambust/video/7532207621995121926"},{"youtube": "https://youtu.be/tWBGcZcLk6M"}, {"youtube": "https://www.youtu.be/kNLH5kJCgmU"}],
         "selected": true,
         "type": "video"
     },
@@ -15,7 +15,7 @@
         "desc": "220k+ views (long-form), 4M views (short-form). Made channel branding, animations and custom templates.",
         "src": "copbust/thumbnail.png",
         "tags": ["pr", "ae", "ps", "ai", "sapphire"],
-        "links": [],
+        "links": [{"youtube": "https://www.youtube.com/shorts/Y5y8xPWgTZY"}, {"youtube": "https://www.youtube.com/shorts/xTeNAOgc2Rw"}, {"youtube": "https://www.youtu.be/DN3A4uRi0B0"}],
         "selected": true,
         "type": "video"
     },

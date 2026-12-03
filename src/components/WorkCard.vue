@@ -1,5 +1,5 @@
 <script setup>
-import { ItchIo } from "@vicons/fa"
+import { ItchIo, Youtube, Tiktok } from "@vicons/fa"
 </script>
 
 <script>
@@ -40,13 +40,15 @@ export default {
     <div class="img-container">
         <img :src="img_src" :alt="title">
     </div>
-    <figcaption>
+    <div class="caption">
         <div class="heading">
             <h1 class="header game-title">{{title}}</h1>
             <ul class="icon-container">
                 <li v-for="link in links" class="icon">
                     <a :href="Object.values(link)[0]">
                     <ItchIo v-if="keyExists(link, 'itchio')"/>
+                    <Youtube v-if="keyExists(link, 'youtube')"/>
+                    <Tiktok v-if="keyExists(link, 'tiktok')"/>
                     </a>
                 </li>
             </ul>
@@ -59,7 +61,7 @@ export default {
                 {{determineTag(tag).name}}
             </li>
         </ul>
-    </figcaption>
+    </div>
 </article>
 </template>
 
@@ -108,7 +110,7 @@ export default {
     border-radius: 20px;
 }
 
-figcaption{
+.caption{
     align-items:flex-start;
     flex: 1 1 200px;
     padding: 0 1em;

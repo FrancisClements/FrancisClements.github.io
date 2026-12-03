@@ -109,7 +109,6 @@ img{
 
 .icon-container{
     display: flex;
-    gap: 15px;
     justify-content: center;
     margin: .5em 0;
 }
@@ -117,7 +116,7 @@ img{
 .icon{
     background-color: transparent;
     border-radius: 2em;
-    padding: 8px;
+    padding: 5px;
     transition: .25s;
 }
 

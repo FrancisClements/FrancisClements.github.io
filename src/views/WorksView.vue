@@ -34,6 +34,7 @@ export default {
             :title="w.title"
             :desc="w.desc"
             :img_src="img_dir + w.src"
+            :links="w.links"
             :tags="w.tags"
         />
     </div>
